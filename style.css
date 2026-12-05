@@ -1,0 +1,87 @@
+
+body {
+    background-color: #e6f3ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #222222;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #286b9c;
+    font-size: 48px;
+    margin-top: 55px;
+    margin-bottom: 35px;
+}
+
+.intro {
+    font-size: 25px;
+}
+
+img {
+    width: 275px;
+    height: 275px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #318bb8;
+    font-size: 34px;
+    font-weight: normal;
+    margin-top: 35px;
+}
+
+h3 {
+    color: #328e52;
+    font-size: 25px;
+    font-weight: normal;
+    margin-top: 25px;
+}
+
+p {
+    font-size: 17px;
+    margin: 12px auto;
+    max-width: 850px;
+}
+
+.goodbye {
+    margin-top: 10px;
+}
+
+.footer {
+    font-size: 14px;
+    margin-top: 25px;
+    padding-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    .intro {
+        font-size: 19px;
+    }
+
+    img {
+        width: 220px;
+        height: 220px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+}
+.goodbye {
+    width: 275px;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.hackclub {
+    color: rgb(97, 15, 129);
+    font-weight: bold;
+    font-size: 20px;
+}
