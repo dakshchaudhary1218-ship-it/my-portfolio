@@ -5,5 +5,12 @@ its a simple portfolio website of mine which shows my interest , achievements an
 -HTML
 -CSS
 
+#Whats inside?
+*introduction*
+*about me*
+*projects*
+*random facts*
+*hackclub*
+
 made as a small project for the hackclub to learn more about things.
 THANK YOU!!
